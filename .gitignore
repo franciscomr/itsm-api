@@ -1,0 +1,23 @@
+.agents
+/docs/
+AGENTS.md
+
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### VS Code ###
+.vscode/
+
+### Environment & OS ###
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
