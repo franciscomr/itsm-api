@@ -113,9 +113,9 @@ class ArchitectureTest {
         noClasses()
                 .that().resideInAPackage("..domain..")
                 .should().dependOnClassesThat().resideInAnyPackage(
-                        "..api..",
-                        "..application..",
-                        "..persistence..",
+                        BASE + "..api..",
+                        BASE + "..application..",
+                        BASE + "..persistence..",
                         "org.springframework.."
                 )
                 .allowEmptyShould(true)
